@@ -1,0 +1,50 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="ifm.css">
+    <title>Document</title>
+</head>
+<body>
+    <div class="fab">
+        <input id="display">
+        <div class="btn">
+<button onclick="fab(1)">1</button>
+<button onclick="fab(2)">2</button>
+<button onclick="fab(3)">3</button>
+<button onclick="fab(4)">4</button>
+<button onclick="fab(0)">0</button>
+<button onclick="fab('*')">*</button>
+<br>
+<button onclick="fab(5)">5</button>
+<button onclick="fab(6)">6</button>
+<button onclick="fab(7)">7</button>
+<button onclick="fab(8)">8</button>
+<button onclick="fab(9)">9</button>
+<button onclick="fab('+')">+</button>
+<br>
+<button onclick="fab('-')">-</button>
+<button onclick="fab('/')">/</button>
+<button onclick="fab('.')">.</button>
+<button onclick="deltedislay()">X</button>
+<button onclick="equaldislay()">=</button>
+<button onclick="fabrice()">del</button>
+<script>
+    const display=document.getElementById("display")
+    function fab(input){
+        display.value +=input;
+    }
+    function deltedislay(){
+        display.value="";
+    }
+    function equaldislay(){
+        display.value=eval(display.value)
+    }
+    function fabrice(){
+        display.value=display.value.slice(0,-1)
+    }
+</script>
+        </div>
+    </div>
+</body>
+</html>

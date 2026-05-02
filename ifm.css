@@ -1,0 +1,15 @@
+.fab{
+    background-color: green;
+    width: 15%;
+    justify-content: center;
+    text-align: center;
+    align-items: center;
+    justify-items: center;
+    margin-top: 15%;
+    margin-left: 35%;
+    padding: 10%;
+}
+button{
+    padding: 3%;
+    gap: 5%;
+}
